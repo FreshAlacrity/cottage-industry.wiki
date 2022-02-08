@@ -43,7 +43,14 @@ This pack includes mods which introduce a vast array of tools and what my game d
 ## Creative Items for the Endgame
 Eventually I want to include wild, complicated, and/or interesting recipes for many of the items intended for creative mode use, if there's any way to make those work in Survival. The first priority is the spawn eggs, but I think it'd be fun to have things like the Creative Motor from Create be an endgame type item for this pack, so we'll be experimenting with ways to make those available and looking for feedback on how that's working.
 
-# Games that inspired some of Cottage Industry's design choices
+# Inspiration
+
+## Modpacks that inspired some of Cottage Industry's design choices
+* [StoneBlock by Sunekaer](https://www.curseforge.com/minecraft/modpacks/stoneblock)
+* [FTB Presents Stoneblock 2](https://www.curseforge.com/minecraft/modpacks/ftb-presents-stoneblock-2)
+* [Create Above & Beyond](https://www.curseforge.com/minecraft/modpacks/create-above-and-beyond)
+
+## Games that inspired some of Cottage Industry's design choices
 * [Undertale](https://en.wikipedia.org/wiki/Undertale) and [Deltarune](https://deltarune.com/)
   * the peaceful path is an option, not the only option
 * [Stardew Valley](https://www.stardewvalley.net/)

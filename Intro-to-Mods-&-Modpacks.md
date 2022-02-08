@@ -1,4 +1,4 @@
-# New to modded Minecraft? Not sure what a mod pack is to begin with?
+# New to modded Minecraft? Not sure what a modpack is to begin with?
 
 Minecraft mods are collections of Java script and assets including JSON and texture images that are used to change the look, feel, and function of Java Edition Minecraft, packed in a .jar file that runs with your Minecraft installation. 
 

@@ -1,0 +1,1 @@
+[Download & Install Cottage Industry With CurseForge (Experimental)](https://www.curseforge.com/minecraft/modpacks/cottage-industry) · [Planning Spreadsheet with Mod & Datapack List](https://docs.google.com/spreadsheets/d/1MNArZYOw71WiJqb6-LdFV4QfBXVaWCjCc2xgWQWzSKI/edit?usp=sharing)

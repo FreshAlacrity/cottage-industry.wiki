@@ -12,3 +12,5 @@ Do you know of a mod that feels like it would fit in well here? Are you making o
 ## Mods to Find, Discover or Create
 - A 'pokedex' of all JEI items with stats for percent held/submitted and option to set a number of them to have held/submitted
 - A fork or cousin of Random Bonemeal Flowers that works in any dimension (and maybe with allow/disallow lists of biomes and dimensions) because it's a bit awkward to just be throwing all the flowers into the tall grass drop table
+- Adding Willow and Mahogany options for Macaw's Bridges
+  - see [examples here](https://github.com/Samlegamer/Macaw-s-Bridges-Compat)

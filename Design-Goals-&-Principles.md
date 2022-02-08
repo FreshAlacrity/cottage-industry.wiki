@@ -23,7 +23,7 @@
     - including optimizations like [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) to address big sources of lag for players
 
 # Long Term Goals
-I'd love for this section to be titled 'Promises' but that's going to take a while to get to! For the meantime it's a bit more like `Hopes and Dreams` but if you spot something missing or that doesn't follow the principles below, I'd absolutely encourage you to contact me or start a [Github Issue](https://github.com/FreshAlacrity/cottage-industry/issues) for it.
+I'd love for this section to be titled 'Promises' but that's going to take a while to get to! For the meantime it's a bit more like 'Hopes and Dreams' but if you spot something missing or that doesn't follow the principles below, I'd absolutely encourage you to contact me or start a [Github Issue](https://github.com/FreshAlacrity/cottage-industry/issues) for it.
 
 ## Everything is Renewable
 This goes along with support for Stone & Skyblock - there should be no resource which can't be renewed given time, effort, and a little creativity. It shouldn't require fishing or villager/piglin/wandering trader exchanges, and you should be able to find the pathways to do that through either this Wiki, Minecraft Wiki (if vanilla), the questline, and/or JEI entries. Ideally the questline will cover the way to all of the major resources that may be complicated to figure out for a new player, but that's still very much a work-in-progress. (If you have suggestions for interesting pathways for making things like the Pigstep Music Disc accessible when exploring Bastions isn't an option, let me know!)

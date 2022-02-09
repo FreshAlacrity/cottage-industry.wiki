@@ -1,5 +1,5 @@
 ### About
-[[Design Goals & Principles]]  
+[[Design Goals and Principles]]  
 [Mod List (Google Sheet)](https://docs.google.com/spreadsheets/d/1MNArZYOw71WiJqb6-LdFV4QfBXVaWCjCc2xgWQWzSKI/edit#gid=1088147862)  
 [[World Generation]]  
 [[Configs]]  
@@ -15,7 +15,7 @@
 [[Crash Logs]]  
 
 ### Confused?
-[[Intro to Mods & Modpacks]]  
+[[Intro to Mods and Modpacks]]  
 [[Datapacks]]  
 
 ### More

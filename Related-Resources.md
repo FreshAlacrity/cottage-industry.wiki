@@ -8,8 +8,6 @@
   - [Create's Current Compatibility Recipes](https://github.com/Creators-of-Create/Create/tree/mc1.18/dev/src/main/resources/data/create/recipes/compat)
 - Bongo
   - https://github.com/noeppi-noeppi/Bongo/blob/master/custom-bingos.md
-- General Modded Minecraft
-  - [Download Forge (for servers etc)](https://files.minecraftforge.net/net/minecraftforge/forge/)
 - Minecraft Commands/Datapacks
   - [Skylinerw's Guide to Loot Tables](https://github.com/skylinerw/guides/blob/master/java/loot%20tables.md)
   - Commands in Books
@@ -22,6 +20,7 @@
       - use the 'FILTER' field to only get the things relevant to the specific datapack/mod you're wanting to troubleshoot or double check everything is working for
 - Github
   - [Syntax for .gitignore Files](https://www.atlassian.com/git/tutorials/saving-changes/gitignore#git-ignore-patterns)
-- Other
-  - The text editor I use: [Visual Studio Code](https://code.visualstudio.com/)
-  - [JDK 17 download page for Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)
+- Modding & Server Hosting
+  - [Download Visual Studio Code (an excellent text editor)](https://code.visualstudio.com/)
+  - [Download Forge (for servers etc)](https://files.minecraftforge.net/net/minecraftforge/forge/)
+  - [Download JDK 17 for Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)

@@ -17,6 +17,10 @@ Handy Checklist for Diagnosing FPS and TPS/Lag:
 - CPU core speed too low
 (From Yamza on from the CurseForge Discord - many thanks!)
 
+## Helpful Guides:
+[Intro to the Tick Loop and How Lag Works from Lucko (the creator of Spark)](https://spark.lucko.me/docs/guides/The-tick-loop)
+[Finding the cause of lag spikes with Spark](https://spark.lucko.me/docs/guides/Finding-lag-spikes)
+
 ## Keybindings
 Many of the keybinding tips below can be applied all at once by downloading [the options.txt file from the repository](https://github.com/FreshAlacrity/cottage-industry/blob/main/options.txt) and replacing the one in your instance with that - please note that doing so will also remap several other things to what I personally use, like changing Q from 'Drop Item' to opening the quest menu.
 

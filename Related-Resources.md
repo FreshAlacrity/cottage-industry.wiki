@@ -20,6 +20,7 @@
       - use the 'FILTER' field to only get the things relevant to the specific datapack/mod you're wanting to troubleshoot or double check everything is working for
 - Github
   - [Syntax for .gitignore Files](https://www.atlassian.com/git/tutorials/saving-changes/gitignore#git-ignore-patterns)
+  - [Intro to Submodules (including a repo inside another repo!)](https://dev.to/jjokah/submodules-a-git-repo-inside-a-git-repo-36l9)
 - Modding & Server Hosting
   - [Download Visual Studio Code (an excellent text editor)](https://code.visualstudio.com/)
   - [Download Forge (for servers etc)](https://files.minecraftforge.net/net/minecraftforge/forge/)

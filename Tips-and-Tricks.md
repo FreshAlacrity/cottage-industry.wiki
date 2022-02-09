@@ -18,7 +18,7 @@ Handy Checklist for Diagnosing FPS and TPS/Lag:
 (From Yamza on from the CurseForge Discord - many thanks!)
 
 ## Helpful Guides:
-* [Intro to the Tick Loop and How Lag Works from Lucko (the creator of Spark)](https://spark.lucko.me/docs/guides/The-tick-loop)
+* [Intro to the tick loop and how lag works from Lucko (the creator of Spark)](https://spark.lucko.me/docs/guides/The-tick-loop)
 * [Finding the cause of lag spikes with Spark](https://spark.lucko.me/docs/guides/Finding-lag-spikes)
 
 ## Keybindings

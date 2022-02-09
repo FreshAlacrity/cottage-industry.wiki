@@ -24,3 +24,4 @@
   - [Syntax for .gitignore Files](https://www.atlassian.com/git/tutorials/saving-changes/gitignore#git-ignore-patterns)
 - Other
   - The text editor I use: [Visual Studio Code](https://code.visualstudio.com/)
+  - [JDK 17 download page for Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)

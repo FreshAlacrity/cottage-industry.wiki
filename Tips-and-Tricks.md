@@ -1,7 +1,7 @@
 # Getting Started
 * Make a Dowsing Rod from Hexerei using sticks and leaves to find the nearest Swamp and Jungle biomes! You can find what you need to get started with Hexerei in those two biomes - look for the leaves changing color to guide you in the right direction (Mahogany trees and Selenite geodes in the Jungle and all the various plants to collect and harvest plus Coven Villages and Willow trees in the Swamp)
-** Watch out though! There's currently a bug where throwing the dowsing rod or placing it in an item frame will crash the game (should be fixed in the next update!)
-![an image of the Dowsing Rod in action](https://freshalacrity.github.io/cottage-industry/images/dowsing_rod.png)
+  * Watch out though! There's currently a bug where throwing the dowsing rod or placing it in an item frame will crash the game (should be fixed in the next update!)
+  * [See how the Dowsing Rod looks in use](https://freshalacrity.github.io/cottage-industry/images/dowsing_rod.png)
 * Look for and activate the Waystones you find along the way - that will let you jump between locations easily
 * JEI is your friend - make sure to use Create's "Ponder" function along with that, to see what all the items can do!
 * Tinker's Construct has a lot to work with and it can be confusing; luckily there is a book (Materials and You) for the mod that you will get starting out. (There will be more information on that here soon as well.)

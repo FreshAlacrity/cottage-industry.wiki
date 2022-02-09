@@ -4,6 +4,19 @@
 * JEI is your friend - make sure to use Create's "Ponder" function along with that, to see what all the items can do!
 * Tinker's Construct has a lot to work with and it can be confusing; luckily there is a book (Materials and You) for the mod that you will get starting out. (There will be more information on that here soon as well.)
 
+# Performance
+Handy Checklist for Diagnosing FPS and TPS/Lag:
+- GPU (AMD specifically has issues)
+- Is the correct GPU used
+- Does the system have enough ram
+- Is the correct ammount of RAM allocated without going over excessively
+- Are other things running in the background leading to lack of RAM
+- Mods used
+- Shaders
+- View distance too high
+- CPU core speed too low
+(From Yamza on from the CurseForge Discord - many thanks!)
+
 ## Keybindings
 Many of the keybinding tips below can be applied all at once by downloading [the options.txt file from the repository](https://github.com/FreshAlacrity/cottage-industry/blob/main/options.txt) and replacing the one in your instance with that - please note that doing so will also remap several other things to what I personally use, like changing Q from 'Drop Item' to opening the quest menu.
 

@@ -1,5 +1,12 @@
-# Modded Minecraft Servers
-  - [Tutorial from the Minecraft wiki](https://minecraft.fandom.com/wiki/Tutorials/Setting_up_a_Minecraft_Forge_server)
+# Playing Minecraft
+  - [The Minecraft Wiki](https://minecraft.fandom.com/wiki/Minecraft_Wiki)
+  - [CurseForge download page](https://download.curseforge.com/)
+
+# Modding & Server Hosting
+  - [Tutorial on how to set up a Forge Server from the Minecraft Wiki](https://minecraft.fandom.com/wiki/Tutorials/Setting_up_a_Minecraft_Forge_server)
+  - [Download Visual Studio Code (an excellent text editor)](https://code.visualstudio.com/)
+  - [Download Forge (for servers etc - CurseForge takes care of this for clients & singleplayer)](https://files.minecraftforge.net/net/minecraftforge/forge/)
+  - [Download JDK 17 for Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)
 
 # For Contributing/Making Similar Projects
 - Create
@@ -10,18 +17,11 @@
   - https://github.com/noeppi-noeppi/Bongo/blob/master/custom-bingos.md
 - Minecraft Commands/Datapacks
   - [Skylinerw's Guide to Loot Tables](https://github.com/skylinerw/guides/blob/master/java/loot%20tables.md)
-  - Commands in Books
-    - https://www.reddit.com/r/MinecraftCommands/comments/m1w9a9/how_to_make_a_written_book_with_clickable/
-  - Advancements
-    - https://advancements.thedestruc7i0n.ca/
-    - https://github.com/skylinerw/guides/blob/master/java/advancements/triggers.md#placed_block
+  - [Commands inside Books](https://www.reddit.com/r/MinecraftCommands/comments/m1w9a9/how_to_make_a_written_book_with_clickable/)
+  - [Advancements Tree Generator](https://advancements.thedestruc7i0n.ca/)
   - Troubleshooting
     - in the game launcher, click the Settings button in the bottom left and then the checkbox for 'Open output log when Minecraft: Java Edition starts'
       - use the 'FILTER' field to only get the things relevant to the specific datapack/mod you're wanting to troubleshoot or double check everything is working for
 - Github
   - [Syntax for .gitignore Files](https://www.atlassian.com/git/tutorials/saving-changes/gitignore#git-ignore-patterns)
   - [Intro to Submodules (including a repo inside another repo!)](https://dev.to/jjokah/submodules-a-git-repo-inside-a-git-repo-36l9)
-- Modding & Server Hosting
-  - [Download Visual Studio Code (an excellent text editor)](https://code.visualstudio.com/)
-  - [Download Forge (for servers etc)](https://files.minecraftforge.net/net/minecraftforge/forge/)
-  - [Download JDK 17 for Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)

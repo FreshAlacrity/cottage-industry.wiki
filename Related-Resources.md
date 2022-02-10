@@ -2,6 +2,10 @@
   - [The Minecraft Wiki](https://minecraft.fandom.com/wiki/Minecraft_Wiki)
   - [CurseForge download page](https://download.curseforge.com/)
 
+# Troubleshooting and Restoring Data
+  - [NBTExplorer - NBT Editor for Windows and Mac](https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-tools/1262665-nbtexplorer-nbt-editor-for-windows-and-mac)
+    - allows editing Create Schematics and world data
+
 # Modding & Server Hosting
   - [Tutorial on how to set up a Forge Server from the Minecraft Wiki](https://minecraft.fandom.com/wiki/Tutorials/Setting_up_a_Minecraft_Forge_server)
   - [Download Visual Studio Code (an excellent text editor)](https://code.visualstudio.com/)

@@ -19,10 +19,12 @@
   - [Create's Current Compatibility Recipes](https://github.com/Creators-of-Create/Create/tree/mc1.18/dev/src/main/resources/data/create/recipes/compat)
 - Bongo
   - https://github.com/noeppi-noeppi/Bongo/blob/master/custom-bingos.md
-- Minecraft Commands/Datapacks
+- Minecraft Datapacks and Commands
   - [Skylinerw's Guide to Loot Tables](https://github.com/skylinerw/guides/blob/master/java/loot%20tables.md)
   - [Commands inside Books](https://www.reddit.com/r/MinecraftCommands/comments/m1w9a9/how_to_make_a_written_book_with_clickable/)
   - [Advancements Tree Generator](https://advancements.thedestruc7i0n.ca/)
+  - [Easy JSON Linter to check syntax for loot tables etc.](https://jsonlint.com/)
+    - Thanks to BlayTheNinth for sharing this on the EiraNet Discord!
   - Troubleshooting
     - in the game launcher, click the Settings button in the bottom left and then the checkbox for 'Open output log when Minecraft: Java Edition starts'
       - use the 'FILTER' field to only get the things relevant to the specific datapack/mod you're wanting to troubleshoot or double check everything is working for

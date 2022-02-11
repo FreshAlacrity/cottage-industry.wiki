@@ -1,4 +1,3 @@
-# Inspiration
 [The Cozy Game Design Manifesto!](https://lostgarden.home.blog/2018/01/24/cozy-games/)
 
 ## Modpacks that inspired some of Cottage Industry's design choices

@@ -1,6 +1,6 @@
-### About
-[[Home]]
-[[Inspiration]]
+### About  
+[[Home]]  
+[[Inspiration]]  
 [[Design Goals and Principles]]  
 [Mod List (Google Sheet)](https://docs.google.com/spreadsheets/d/1MNArZYOw71WiJqb6-LdFV4QfBXVaWCjCc2xgWQWzSKI/edit#gid=1088147862)  
 [[World Generation]]  

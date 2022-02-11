@@ -42,6 +42,19 @@ This pack includes mods which introduce a vast array of tools and what my game d
 ## Creative Items for the Endgame
 Eventually I want to include wild, complicated, and/or interesting recipes for many of the items intended for creative mode use, if there's any way to make those work in Survival. The first priority is the spawn eggs, but I think it'd be fun to have things like the Creative Motor from Create be an endgame type item for this pack, so we'll be experimenting with ways to make those available and looking for feedback on how that's working.
 
+# What this pack *doesn't* have
+- Extra dungeons and bosses
+  - none of those; in fact you never have to encounter a vanilla dungeon or boss
+- Interesting combat mechanics
+  - not here; it's not specifically nerfed but there aren't any real extras in this area besides the Tinker's weapons
+- Vanilla progression
+  - not really; between Terralith and the added recipes and crafting methods, it's not much like vanilla anymore
+- Locked content
+  - there are no eras or stages or anything, you can do things out of order or even skip entire pathways if you like
+
+# Will it still be fun?
+I don't know! It definitely changes the tone of Minecraft, and it's definitely not a pack everyone will enjoy - some people really like the combat aspect of Minecraft, and we're not including much here for those people. On a personal level, I'm making this pack because it's something I wanted and couldn't find, but there may be a reason for that - maybe when you change Minecraft this much, it stops being enjoyable? It's still something I want to attempt, though, and I think for people who find something to love and enjoy about building, exploring, and tinkering with automation, there will at least be something to try out!
+
 # Inspiration
 
 ## Modpacks that inspired some of Cottage Industry's design choices
@@ -59,6 +72,3 @@ Eventually I want to include wild, complicated, and/or interesting recipes for m
 * [Slipways](https://slipways.net/)
   * one playthrough may not take long, but each one is different
   * resources are valuable not just in their own right, but because they can be traded and transformed into others
-
-# Will it still be fun?
-I don't know! It definitely changes the tone of Minecraft, and it's definitely not a pack everyone will enjoy - some people really like the combat aspect of Minecraft, and we're not including much here for those people. On a personal level, I'm making this pack because it's something I wanted and couldn't find, but there may be a reason for that - maybe when you change Minecraft this much, it stops being enjoyable? It's still something I want to attempt, though, and I think for people who find something to love and enjoy about building, exploring, and tinkering with automation, there will at least be something to try out!

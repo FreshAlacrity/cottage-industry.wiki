@@ -19,6 +19,7 @@ Start a pomodoro unit: `/function pom:start`
 ```
 /gamerule sendCommandFeedback true
 /gamerule sendCommandFeedback false
+/gamerule mobGriefing false
 ```
 
 ## Gamerule Groups

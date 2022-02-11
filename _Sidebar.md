@@ -22,4 +22,5 @@
 [[Datapacks]]  
 
 ### More
+[[Commands]]
 [[Related Resources]]  

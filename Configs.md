@@ -4,3 +4,5 @@ Xaero's map mods include a feature where it'll make a popup when the game starts
 ## Water Strainer
 Drop tables for both varieties of water strainer have been changed; new things have been added and dead fish have been removed.
 
+## Asteroid Dimension & Dungeons
+The asteroid dimension and its biomes have been added to several disallow lists in various mods to prevent dungeons, urns, and other things showing up there; details are available [in the readme for that datapack](https://github.com/FreshAlacrity/asteroid-dimension).

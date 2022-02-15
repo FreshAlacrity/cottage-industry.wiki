@@ -15,3 +15,6 @@ Do you know of a mod that feels like it would fit in well here? Are you making o
   - This isn't a flaw in the mod, it's due to bonemeal not generating flowers by default outside the Overworld to begin with
 - Adding Willow and Mahogany options for Macaw's Bridges
   - see [examples here](https://github.com/Samlegamer/Macaw-s-Bridges-Compat)
+
+## Questions to Find Answers For
+Is there a way to submit the filling + emptying recipes for Hexerei compatibility to go into [Create's compatibility recipes](https://github.com/Creators-of-Create/Create/tree/mc1.18/dev/src/main/resources/data/create/recipes/compat)?

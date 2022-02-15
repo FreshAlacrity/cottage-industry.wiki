@@ -7,6 +7,8 @@
     - allows editing Create Schematics and world data
 
 # Modding & Server Hosting
+  - F3+H in-game will show item IDs in the hover-text for inventory items
+    - [See even more Debug Keys listed on the Minecraft Wiki](https://minecraft.fandom.com/wiki/Debug_screen#More_debug-keys)
   - [Tutorial on how to set up a Forge Server from the Minecraft Wiki](https://minecraft.fandom.com/wiki/Tutorials/Setting_up_a_Minecraft_Forge_server)
   - [Download Visual Studio Code (an excellent text editor)](https://code.visualstudio.com/)
   - [Download Forge (for servers etc - CurseForge takes care of this for clients & singleplayer)](https://files.minecraftforge.net/net/minecraftforge/forge/)

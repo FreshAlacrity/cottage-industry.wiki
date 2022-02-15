@@ -2,6 +2,8 @@
 ## Beta Testers
 Are you great at breaking things, and then figuring out why they broke? Do you like knowing that your feedback will change and improve the pack you're playing? Let me know! I'd love to have folks involved who enjoy trying out the development builds and suggesting changes and areas for improvement or spotting issues before things get to the Release stage.
 
+Want to help playtest the server versions? See [[Test Servers]]
+
 ## Experienced server owners
 Does the style of this pack appeal to you? Are you interested in running a Cottage Industry server? Let me know! I could use help testing the pack as a server and would appreciate your insights into what I can include or do in this pack to make your job easier.
 

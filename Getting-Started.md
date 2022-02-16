@@ -9,6 +9,8 @@
   * Make the Part Builder and Tinker Station to construct your first tool parts and then put those together
   * Consult the _Materials and You_ handbook for more information about what each material's bonus is for different tool parts
     * All the parts can be replaced with upgrades as you go, so I encourage testing out different materials to find out what suits you best!
+  * A Seared Melter and a fuel source will get you started with metal tool parts as well
+    * Craft a Book and some Grout together for the _Puny Smelting_ book to learn about the new materials
 * Collect Andesite and Iron to get started with Create
   * Craft a Water Wheel or a Windmill Bearing and 8+ Sail Frames to get some rotational power going
   * A Millstone and a Mechanical Press are a great first step into seeing what Create can do

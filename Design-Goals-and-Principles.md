@@ -20,6 +20,11 @@
   - including mods like [In Control](https://www.curseforge.com/minecraft/mc-mods/in-control) to make it easier to tweak spawn rates and enjoy the mobs you love while keeping fish out of your kelp farm and not have mysterious entities slowing down your server
   - including optimizations like [Clumps](https://www.curseforge.com/minecraft/mc-mods/clumps) to address big sources of lag for players
   - testing with slower and older computers in mind
+- exceptional documentation
+  - supporting mod and datapack creators
+    - showing appreciation for open source projects
+  - making the pack friendly to folks new to modded Minecraft
+  - helping keep everything organized for folks who want to create forks of the pack
 
 # Long Term Goals
 I'd love for this section to be titled 'Promises' but that's going to take a while to get to! For the meantime it's a bit more like 'Hopes and Dreams' but if you spot something missing or that doesn't follow the principles below, I'd absolutely encourage you to contact me or start a [Github Issue](https://github.com/FreshAlacrity/cottage-industry/issues) for it.

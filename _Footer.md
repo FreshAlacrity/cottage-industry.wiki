@@ -1,5 +1,4 @@
 If I missed anything or could improve this information, please let me know! 💚
-
-[Download the Cottage Industry Modpack from CurseForge (Experimental)](https://www.curseforge.com/minecraft/modpacks/cottage-industry)  
-[Check out the Planning Spreadsheet (includes a full Mod & Datapack list)](https://docs.google.com/spreadsheets/d/1MNArZYOw71WiJqb6-LdFV4QfBXVaWCjCc2xgWQWzSKI/edit?usp=sharing)  
-[Make a suggestion or report a problem with a GitHub Issue](https://github.com/FreshAlacrity/cottage-industry/issues)  
+Download and install the pack from [CurseForge (marked as Experimental)](https://www.curseforge.com/minecraft/modpacks/cottage-industry)  
+Full list of mods that are included or being considered: [Planning Spreadsheet](https://docs.google.com/spreadsheets/d/1MNArZYOw71WiJqb6-LdFV4QfBXVaWCjCc2xgWQWzSKI/edit?usp=sharing)  
+For suggestions, reporting issues, and to get help with the pack: [GitHub Issues](https://github.com/FreshAlacrity/cottage-industry/issues)  

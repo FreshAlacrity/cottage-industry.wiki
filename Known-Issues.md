@@ -1,3 +1,6 @@
+## Puzzles
+- World generation has large straight 'seams' that are very obvious - is this an issue with Terralith?
+
 ## Issues with a Known Cause
 *hopefully these will all be fixed soon!*
 - The Dowsing Rod from Hexerei will crash the game if thrown or placed in an item frame

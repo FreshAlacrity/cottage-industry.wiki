@@ -1,3 +1,8 @@
+To keep things familiar, Cottage Industry makes minimal config changes to the included mods. This page is a list of the changes that have been made - we'll try to keep it complete and up-to-date but if you notice something missing, [[let me know!|Contact-Information]] See also [[Design Goals and Principles]] if you're curious about other design decisions made for the pack.
+
+## Hexerei
+* Not an official config option, but we've added Create's Tree Fertilizer and Supplementaries' Wild Flax as possible Herb Jar contents using the built-in 'herbs' tag
+
 ## Waystones
 * Using Waystones within a dimension is set to free in this pack; it does however cost exp to bring along leashed entities and to cross between dimensions still.
 

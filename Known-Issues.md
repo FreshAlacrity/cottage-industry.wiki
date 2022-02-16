@@ -1,5 +1,4 @@
-## Puzzles
-- World generation has large straight 'seams' that are very obvious - is this an issue with Terralith?
+See also [GitHub Issues for Cottage Industry](https://github.com/FreshAlacrity/cottage-industry/issues)
 
 ## Issues with a Known Cause
 *hopefully these will all be fixed soon!*

@@ -13,11 +13,11 @@
 ### Starting Out
 [[Getting Started]]  
 [[Where can I find...?]]  
-[[Tips and Tricks]]  
 [[Storage]]  
 [[Item Transport]]  
 
 ### Troubleshooting
+[[Tips and Tricks]]  
 [[Crash Logs]]  
 
 ### Confused?

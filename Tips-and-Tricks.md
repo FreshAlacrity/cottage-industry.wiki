@@ -1,5 +1,3 @@
-New to the pack or to modded Minecraft? You may also want to check out the [[Getting Started]] page :)
-
 # Performance
 Handy Checklist for Diagnosing FPS and TPS/Lag:
 - GPU (AMD specifically has issues)

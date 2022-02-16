@@ -11,8 +11,9 @@
 [[Test Servers]]
 
 ### Starting Out
-[[Tips and Tricks]]  
+[[Getting Started]]  
 [[Where can I find...?]]  
+[[Tips and Tricks]]  
 [[Storage]]  
 [[Item Transport]]  
 

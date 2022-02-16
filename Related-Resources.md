@@ -15,6 +15,8 @@
   - [Download JDK 17 for Windows](https://www.oracle.com/java/technologies/downloads/#jdk17-windows)
 
 # For Contributing/Making Similar Projects
+- Forge Mods & Modpacks
+  - [Useful Mods for Performance & More](https://github.com/NordicGamerFE/usefulmods)
 - Create
   - [Create's Guide on Adding Custom Recipes with Data Packs](https://github.com/Creators-of-Create/Create/wiki/Custom-Recipes)
   - [Create's Existing Recipes](https://github.com/Creators-of-Create/Create/tree/mc1.18/dev/src/generated/resources/data/create/recipes)

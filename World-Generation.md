@@ -3,7 +3,7 @@
 The seed from /seed is INCORRECT; with Terralith you need to use the seed found in overworld.json, or, more conveniently, the number found in the name of the zipped datapack file.
 Seed ideas from the [Curated Seeds List for Terralith](https://seedfix.stardustlabs.net/seeds/)
 * [spawns you in a massive canyon full of blooming biomes](https://seedfix.stardustlabs.net/seeds/3480508649305364)
-* [five villages and beautiful mountains](https://seedfix.stardustlabs.net/seeds/-2823420731214867186)
+* [five villages and beautiful mountains near spawn](https://seedfix.stardustlabs.net/seeds/-2823420731214867186)
 
 ## Quark
 Quark adds new stone types, corundum crystals, colorful trees, rings of flowers with treasure in the middle, and more! Quark dungeons do spawn in the overworld in this pack (including megadungeons, which can be found using the /locate command as usual even with Terralith installed). Quark also adds Monster Boxes and these have been included in the pack, to add a little danger to spelunking when mob spawning is turned off - they work similar to spawners in that you need to get close for the mobs to spawn, but will only spawn a limited number of mobs and then disappear.

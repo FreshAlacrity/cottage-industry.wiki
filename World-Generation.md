@@ -1,6 +1,7 @@
 # Overworld
 ## Terralith
-The seed from /seed is INCORRECT; with Terralith you need to use the seed found in overworld.json, or, more conveniently, the number found in the name of the zipped datapack file.
+Terralith can make it difficult to find vanilla biomes, so it helps to check out the world in advance and make sure there are suitable swamps and jungles nearby. Terralith can also [interfere with Stronghold spawning](https://github.com/FreshAlacrity/cottage-industry/issues/47) due to how Minecraft is handling that in the base code (it's not something they can fix but hopefully will be working again in future versions of Minecraft). If you don't wish to double-check those things for yourself, the easiest way to make sure your worlds will have these features is using a datapack version of Terralith with a seed from the list below. Just be sure to delete the mod version of Terralith from your mods folder when using the datapack!
+**Note:** The seed from /seed is INCORRECT; with Terralith you need to use the seed found in overworld.json, or, more conveniently, the number found in the name of the zipped datapack file. (There may not be a good way to get the seed used in the mod version - if you find one please let me know!)
 Seed ideas from the [Curated Seeds List for Terralith](https://seedfix.stardustlabs.net/seeds/)
 * [spawns you in a massive canyon full of blooming biomes](https://seedfix.stardustlabs.net/seeds/3480508649305364)
 * [five villages and beautiful mountains near spawn](https://seedfix.stardustlabs.net/seeds/-2823420731214867186)
@@ -21,6 +22,9 @@ Waystones can be found dotted around the world; the most reliable (but not guara
 
 ## Quark
 Adds obsidian spikes which can hide a Blaze Spawner inside (look for the Blaze Lantern)
+
+## Tinker's Construct
+Adds Ichor Crystal geodes (the ones I found were near the Nether roof)
 
 # End
 ## [Fokastudio's Ender Expansion](https://www.planetminecraft.com/data-pack/fokastudio-s-ender-expansion/)

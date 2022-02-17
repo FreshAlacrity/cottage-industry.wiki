@@ -16,3 +16,6 @@ To keep things familiar, Cottage Industry makes minimal config changes to the in
 ## Asteroid Dimension
 * The asteroid dimension and its biomes have been added to several disallow lists in various mods to prevent dungeons, urns, and other things showing up there
   * Details are available [in the readme for that datapack](https://github.com/FreshAlacrity/asteroid-dimension).
+
+## Quark
+* Natural generation of Shiba mobs and vanilla mob variants is turned off

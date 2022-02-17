@@ -1,5 +1,6 @@
 ## First Steps
-* JEI is your friend - check out the interface and 
+* JEI is your friend; make sure you know how to toggle the panel on and off (default `o`)
+  * Right-click on items in the side panel to see what they can be crafted into, and left click to see how to craft them
 * Make a Dowsing Rod from Hexerei using sticks and leaves to find the nearest Swamp and Jungle biomes! You can find what you need to get started with Hexerei in those two biomes - look for the leaves changing color to guide you in the right direction (Mahogany trees and Selenite geodes in the Jungle and all the various plants to collect and harvest plus Coven Villages and Willow trees in the Swamp)
   * Watch out though! There's currently a bug where throwing the dowsing rod or placing it in an item frame will crash the game (should be fixed in the next update!)
   * [See how the Dowsing Rod looks in use](https://freshalacrity.github.io/cottage-industry/images/dowsing_rod.png)

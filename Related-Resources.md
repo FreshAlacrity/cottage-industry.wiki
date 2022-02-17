@@ -35,3 +35,4 @@
 - Github
   - [Syntax for .gitignore Files](https://www.atlassian.com/git/tutorials/saving-changes/gitignore#git-ignore-patterns)
   - [Intro to Submodules (including a repo inside another repo!)](https://dev.to/jjokah/submodules-a-git-repo-inside-a-git-repo-36l9)
+    - [Stopping 'dirty' submodule changes from showing up in the main repo's change list](https://github.com/desktop/desktop/issues/7823#issuecomment-581195520)

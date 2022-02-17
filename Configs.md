@@ -6,6 +6,10 @@ To keep things familiar, Cottage Industry makes minimal config changes to the in
 ## Waystones
 * Using Waystones within a dimension is set to free in this pack; it does however cost exp to bring along leashed entities and to cross between dimensions still.
 
+## Falling Through
+* You can also fall from the End to the Overworld and from the Overworld to the Nether if you can get through the bedrock - it's also possible to go up from the Nether to the Overworld if you can get onto the roof (these are defaults for Falling Through)
+* Ideally, getting above the build limit height in the overworld will also transport the player to the End - the configs are set up for this already but it's [not currently working (as of 2/17/22)](https://github.com/FreshAlacrity/cottage-industry/issues/46)
+
 ## Xaero's Minimap and Xaero's Worldmap
 * Minimap is visible by default
 * Xaero's map mods include a feature where it'll make a popup when the game starts if there are new versions of the mods available; this is turned off for the pack so it's not popping up before there's a release for the whole pack available. You can enable the popups again by changing updateNotification from false to true and ignoreUpdate from 1000000 to 0 in the config files.

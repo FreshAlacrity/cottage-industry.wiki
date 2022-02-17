@@ -23,6 +23,9 @@
   * Make sure to use Create's "Ponder" function, to see what all the items can do!
 * More information here soon!
 
+## Useful Tools & Techniques
+* [[Schematics]]
+
 ## Keybindings
 Many of the keybinding tips below can be applied all at once by downloading [the options.txt file from the repository](https://github.com/FreshAlacrity/cottage-industry/blob/main/options.txt) and replacing the one in your instance with that - please note that doing so will also remap several other things to what I personally use, like changing Q from 'Drop Item' to opening the quest menu.
 

@@ -27,7 +27,7 @@ Adds obsidian spikes which can hide a Blaze Spawner inside (look for the Blaze L
 adds many new striking and colorful biomes to the End - recently updated to FokaStudio's Ender Expansion v1.2a!
 
 ## Quark
-Adds large Myalite deposits
+Adds large Myalite deposits and dungeons
 Also may be included but haven't been spotted yet: Spiral Spires
 
 # Setting Up

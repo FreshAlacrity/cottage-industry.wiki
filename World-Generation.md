@@ -6,7 +6,8 @@ Seed ideas from the [Curated Seeds List for Terralith](https://seedfix.stardustl
 * [five villages and beautiful mountains](https://seedfix.stardustlabs.net/seeds/-2823420731214867186)
 
 ## Quark
-Quark adds corundum crystals, colorful trees, rings of flowers with treasure in the middle, and more! Quark dungeons do spawn in the overworld in this pack (including megadungeons, which can be found using the /locate command as usual even with Terralith installed). I haven't spotted or been able to use /locatebiome on the Glimmering Weald however, sadly!
+Quark adds new stone types, corundum crystals, colorful trees, rings of flowers with treasure in the middle, and more! Quark dungeons do spawn in the overworld in this pack (including megadungeons, which can be found using the /locate command as usual even with Terralith installed). Quark also adds Monster Boxes and these have been included in the pack, to add a little danger to spelunking when mob spawning is turned off - they work similar to spawners in that you need to get close for the mobs to spawn, but will only spawn a limited number of mobs and then disappear.
+Also may be included but haven't been spotted yet: Glimmering Weald biome, permafrost
 
 ## Supplementaries
 Supplementaries adds wild flax, urns, and cute little way-signs that point the way to nearby landmarks (like Villages)
@@ -18,9 +19,15 @@ Waystones can be found dotted around the world; the most reliable (but not guara
 ## [Amplified Nether](https://www.curseforge.com/minecraft/mc-mods/amplified-nether)
 3d nether biomes and a taller ceiling for an epic feel to the Nether
 
+## Quark
+Adds obsidian spikes which can hide a Blaze Spawner inside (look for the Blaze Lantern)
+
 # End
 ## [Fokastudio's Ender Expansion](https://www.planetminecraft.com/data-pack/fokastudio-s-ender-expansion/)
 adds many new striking and colorful biomes to the End - recently updated to FokaStudio's Ender Expansion v1.2a!
+
+## Quark
+Adds Spiral Spires 
 
 # Setting Up
 ## Chunky Pregenerator

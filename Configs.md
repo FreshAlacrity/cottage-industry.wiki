@@ -4,7 +4,7 @@ To keep things familiar, Cottage Industry makes minimal config changes to the in
 * Not an official config option, but we've added Create's Tree Fertilizer and Supplementaries' Wild Flax as possible Herb Jar contents using the built-in 'herbs' tag
 
 ## Waystones
-* Using Waystones within a dimension is set to free in this pack; it does however cost exp to bring along leashed entities and to cross between dimensions still.
+* Using Waystones within a dimension is set to free in this pack; it does however cost exp to bring along leashed entities and to cross between dimensions still. It's also possible for players to break waystones, make global waystones, use the inventory button to go to the nearest waystone, and every village should generate with a waystone in a central location.
 
 ## Falling Through
 * You can also fall from the End to the Overworld and from the Overworld to the Nether if you can get through the bedrock - it's also possible to go up from the Nether to the Overworld if you can get onto the roof (these are defaults for Falling Through)

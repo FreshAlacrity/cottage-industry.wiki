@@ -10,8 +10,8 @@
 ### Toolbelt & Pouches
 ### Quark's Crate
 * Compact GUI
-* Holds 640 stacks of items
-* Holds 
+* Holds 640 items (not stacks - the number of items in each slot matters!)
+
 ### Tinker's Construct Part Chest
 ### Tinker's Construct Cast Chest
 ### Tinker's Chest

@@ -1,9 +1,9 @@
 Test:
 
-[See Tips & Tricks](wiki/Tips-&-Tricks/Helpful-Guides)
+[See Tips & Tricks](wiki/Tips-and-Tricks/Helpful-Guides)
 
-[See Tips & Tricks](wiki/Tips-&-Tricks#Helpful-Guides)
+[See Tips & Tricks](wiki/Tips-and-Tricks#Helpful-Guides)
 
-[See Tips & Tricks](Tips-&-Tricks#Helpful-Guides)
+[See Tips & Tricks](Tips-and-Tricks#Helpful-Guides)
 
-[See Tips & Tricks](Tips-&-Tricks/Helpful-Guides)
+[See Tips & Tricks](Tips-and-Tricks/Helpful-Guides)
